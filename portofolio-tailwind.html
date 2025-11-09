@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Paula Scher - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+    <div class="container mx-auto p-4">
+
+        <div class="md:flex md:space-x-6 items-center mb-10">
+            <div class="md:w-1/3 flex justify-center mb-4 md:mb-0">
+                <img src="profile.jpg" class="rounded-full shadow-lg w-48 h-48 object-cover">
+            </div>
+
+            <div class="md:w-2/3 text-center md:text-left">
+                <h2 class="text-3xl font-bold text-blue-600">Paula Scher</h2>
+                <p class="text-gray-700 mt-2">Desainer grafis terkemuka dan partner di firm desain Pentagram. Dikenal melalui karya branding publik seperti CitiBank dan The Public Theater.</p>
+            </div>
+        </div>
+
+        <h3 class="text-2xl font-semibold mb-3">Galeri Karya</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mb-10">
+        
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya1.jpg" class="w-full">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya2.jpg" class="w-full">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya3.jpg" class="w-full">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya4.jpg" class="w-full">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya5.jpg" class="w-full">
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <img src="karya6.jpg" class="w-full">
+            </div>
+
+        </div>
+
+        <h3 class="text-2xl font-semibold mb-3">Kontak</h3>
+
+        <form class="md:w-1/2">
+
+            <label class="block text-gray-700 text-sm font-bold mb-2">Nama</label>
+            <input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline mb-4">
+
+            <label class="block text-gray-700 text-sm font-bold mb-2">Email</label>
+            <input type="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline mb-4">
+
+            <label class="block text-gray-700 text-sm font-bold mb-2">Pesan</label>
+            <textarea rows="4" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline mb-4"></textarea>
+            
+            <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline w-full">Kirim</button>
+        </form>
+
+    </div>
+
+    <footer class="text-center py-4 bg-gray-100 mt-8">
+        <p class="text-gray-600">&copy; 2025 Portofolio Paula Scher</p>
+    </footer>
+
+</body>
+</html>

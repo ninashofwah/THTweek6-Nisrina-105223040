@@ -1,0 +1,15 @@
+1. Perbedaan utama Bootstrap 5 vs Tailwind CSS
+    - Bootstrap menyediakan komponen siap pakai, seperti card, button, form, navbar, dan grid layout. Jadi saat digunakan, tampilan akan cepat jadi karena tinggal memakai class yang sudah ada.
+    - Tailwind CSS menggunakan kelas-kelas kecil (utility class) seperti p-4, bg-blue-500, grid, text-center, dan seterusnya. Tailwind lebih fleksibel dalam desain, tetapi tidak menyediakan komponen siap pakai.
+
+2. Ukuran file
+    - Bootstrap terlihat lebih bersih karena banyak styling yang ditangani melalui kelas komponen.
+    - Tailwind menjadi lebih panjang (verbose) karena setiap detail styling ditulis langsung pada elemen HTML menggunakan kelas utilitas.
+
+   Pendekatan kustomisasi
+    - Bootstrap cenderung dikustomisasi dengan menimpa CSS atau menggunakan variabel Sass, sehingga gaya dasarnya cukup terbatas tanpa modifikasi tambahan.
+    - Tailwind sangat mudah dikustomisasi melalui konfigurasi tema di tailwind.config.js, sehingga tampilan dapat disesuaikan tanpa menulis CSS tambahan.
+
+3. Kapan sebaiknya menggunakan Bootstrap dan Tailwind CSS
+    - Bootstrap cocok digunakan jika ingin membuat tampilan cepat, standar, responsif, dan tidak membutuhkan desain yang terlalu custom.
+    - Tailwind CSS cocok digunakan jika ingin tampilan unik, modern, dan ingin mengatur gaya tampilan secara spesifik tanpa membuat file CSS tambahan.
